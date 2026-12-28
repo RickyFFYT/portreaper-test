@@ -1,0 +1,10 @@
+{
+  "name": "portreaper-test",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Read-only macOS port scan extension for Minotauris. A test example for PortReaper.",
+  "license": "MIT",
+  "scripts": {
+    "test": "node test/manifest.mjs && node test/smoke.mjs"
+  }
+}

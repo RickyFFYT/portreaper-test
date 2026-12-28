@@ -1,0 +1,26 @@
+{
+  "manifestVersion": 2,
+  "id": "com.minotauris.portscan",
+  "name": "Port Scan (read only)",
+  "version": "0.1.0",
+  "publisher": {
+    "id": "minotauris"
+  },
+  "description": "Read-only macOS TCP port scan. Maps listening ports to processes and verifies process identity by executable path and bundle id. It cannot end a process.",
+  "runtime": {
+    "kind": "process",
+    "language": "node",
+    "entry": "server/main.cjs",
+    "transport": "stdio",
+    "startupTimeoutMs": 10000
+  },
+  "capabilities": {
+    "desktop": [
+      "processControl"
+    ]
+  },
+  "pricing": {
+    "model": "free",
+    "currency": "USD"
+  }
+}
